@@ -21,3 +21,21 @@ redirect-from: optical flow
 
 - Testing: testing addition of a line with webhooks...
   - `ping` and `gollum` detected...
+
+## Visual addendum
+
+![](https://raw.githubusercontent.com/lmmx/shots/master/2016/Aug/optic-flow-webhooks.jpg) ([via](https://github.com/lmmx/shots/commit/743afbbd9a4e2fe6261089148688380d1c0b4fc9))
+
+> “The phenomenology of  
+ optic flow:  
+its dependence  
+on observer motion  
+and environment”  
+> ---  
+> “has been known    
+for decades”  
+...  
+> Motion field determined  
+by geometry of the camera: namely  
+the projection function  
+[↳ L<sup><sub>INEAR ALGEBRA</sub></sup>](https://en.wikipedia.org/wiki/Projection_(linear_algebra))
