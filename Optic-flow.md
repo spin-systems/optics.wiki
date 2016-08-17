@@ -3,6 +3,7 @@ redirect-from: optical flow
 ```
 
 - Wikipedia: [Optical flow](https://en.wikipedia.org/wiki/Optical_flow)
+- See also: [flow : : Causal entropic forces](https://github.com/spin-systems/flow/wiki/Causal-entropic-forces-thread)
 
 > The phenomenology of optic flow, its dependence on observer motion and environment has been qualitatively known for decades. Only during the early 80s were popular algorithms proposed for the estimation of optic flow from image sequences (Lucas & Kanade, 1981; Horn & Schunck, 1981), whereas an analytic model for optic flow was formulated as early as the mid-60s (Gordon, 1965; Koenderink & Van Doorn, 1976; Longuet-Higgins & Prazdny, 1980). Horn (1986, p. 278) calls this analytic model of optic flow “motion field”, which is a geometrical concept. __This motion field is determined by the geometry of the camera, namely the projection function__, the movement of the camera, and the geometry in the scene. In the literature, the motion field is often confounded with the optic flow, which is defined by the temporal change of the registered patterns of light. The motion field as analytic model was formulated for a pinhole camera in locomotion. Locomotion is approximated by three translational and three rotational instantaneous velocities.
 
